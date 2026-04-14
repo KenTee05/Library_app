@@ -1,0 +1,10 @@
+The Name of the Wind;Patrick Rothfuss;Available;False
+1984;George Orwell;Available;False
+The Hobbit;J.R.R. Tolkien;Available;False
+Dune;Frank Herbert;Available;False
+Foundation;Isaac Asimov;Available;False
+Mistborn;Brandon Sanderson;Available (E-Book);False
+The Way of Kings;Brandon Sanderson;Available (E-Book);False
+Digital Fortress;Dan Brown;Available (E-Book);False
+Snow Crash;Neal Stephenson;Available (E-Book);False
+Harry Potter;J.K Rowling;Available;False

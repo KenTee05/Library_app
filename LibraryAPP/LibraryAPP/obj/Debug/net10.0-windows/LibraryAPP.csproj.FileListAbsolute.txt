@@ -1,0 +1,17 @@
+C:\GitHub_jutut\LibraryAPP\LibraryAPP\bin\Debug\net10.0-windows\LibraryAPP.exe
+C:\GitHub_jutut\LibraryAPP\LibraryAPP\bin\Debug\net10.0-windows\LibraryAPP.deps.json
+C:\GitHub_jutut\LibraryAPP\LibraryAPP\bin\Debug\net10.0-windows\LibraryAPP.runtimeconfig.json
+C:\GitHub_jutut\LibraryAPP\LibraryAPP\bin\Debug\net10.0-windows\LibraryAPP.dll
+C:\GitHub_jutut\LibraryAPP\LibraryAPP\bin\Debug\net10.0-windows\LibraryAPP.pdb
+C:\GitHub_jutut\LibraryAPP\LibraryAPP\obj\Debug\net10.0-windows\LibraryAPP.Form1.resources
+C:\GitHub_jutut\LibraryAPP\LibraryAPP\obj\Debug\net10.0-windows\LibraryAPP.csproj.GenerateResource.cache
+C:\GitHub_jutut\LibraryAPP\LibraryAPP\obj\Debug\net10.0-windows\LibraryAPP.GeneratedMSBuildEditorConfig.editorconfig
+C:\GitHub_jutut\LibraryAPP\LibraryAPP\obj\Debug\net10.0-windows\LibraryAPP.AssemblyInfoInputs.cache
+C:\GitHub_jutut\LibraryAPP\LibraryAPP\obj\Debug\net10.0-windows\LibraryAPP.AssemblyInfo.cs
+C:\GitHub_jutut\LibraryAPP\LibraryAPP\obj\Debug\net10.0-windows\LibraryAPP.csproj.CoreCompileInputs.cache
+C:\GitHub_jutut\LibraryAPP\LibraryAPP\obj\Debug\net10.0-windows\LibraryAPP.sourcelink.json
+C:\GitHub_jutut\LibraryAPP\LibraryAPP\obj\Debug\net10.0-windows\LibraryAPP.dll
+C:\GitHub_jutut\LibraryAPP\LibraryAPP\obj\Debug\net10.0-windows\refint\LibraryAPP.dll
+C:\GitHub_jutut\LibraryAPP\LibraryAPP\obj\Debug\net10.0-windows\LibraryAPP.pdb
+C:\GitHub_jutut\LibraryAPP\LibraryAPP\obj\Debug\net10.0-windows\LibraryAPP.genruntimeconfig.cache
+C:\GitHub_jutut\LibraryAPP\LibraryAPP\obj\Debug\net10.0-windows\ref\LibraryAPP.dll
