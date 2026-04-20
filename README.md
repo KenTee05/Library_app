@@ -108,4 +108,5 @@ Ohjelma demonstroi keskeisiä olio-ohjelmoinnin käsitteitä:
 * polymorfismi (GetDescription)
 * kapselointi (ominaisuudet ja metodit luokissa)
 
-* Ohjelmassa on käytetty AI:ta koodin tarkastamiseen ja kommennoinnin apuna
+**AI:n käyttö**
+Ohjelmassa on käytetty AI:ta koodin tarkastamiseen ja kommennoinnin apuna
