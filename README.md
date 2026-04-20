@@ -109,4 +109,4 @@ Ohjelma demonstroi keskeisiä olio-ohjelmoinnin käsitteitä:
 * kapselointi (ominaisuudet ja metodit luokissa)
 
 **AI:n käyttö**
-* Ohjelmassa on käytetty AI:ta koodin tarkastamiseen ja kommennoinnin apuna
+* Ohjelmassa on käytetty AI:ta koodin tarkastamiseen ja kommenntoinnin apuna
