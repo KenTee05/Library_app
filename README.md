@@ -108,6 +108,4 @@ Ohjelma demonstroi keskeisiä olio-ohjelmoinnin käsitteitä:
 * polymorfismi (GetDescription)
 * kapselointi (ominaisuudet ja metodit luokissa)
 
-Lisäksi ohjelma näyttää, miten käyttöliittymä ja taustalogiikka yhdistetään käytännön sovelluksessa.
-
-Tämä tekee ohjelmasta selkeän esimerkin pienestä mutta toimivasta kirjastojärjestelmästä.
+* Ohjelmassa on käytetty AI:ta koodin tarkastamiseen ja kommennoinnin apuna
